@@ -1,0 +1,258 @@
+//Microsoft Developer Studio generated resource script.
+//
+#include "resource.h"
+
+#define APSTUDIO_READONLY_SYMBOLS
+/////////////////////////////////////////////////////////////////////////////
+//
+// Generated from the TEXTINCLUDE 2 resource.
+//
+#include "afxres.h"
+
+/////////////////////////////////////////////////////////////////////////////
+#undef APSTUDIO_READONLY_SYMBOLS
+
+/////////////////////////////////////////////////////////////////////////////
+// English (U.S.) resources
+
+#if !defined(AFX_RESOURCE_DLL) || defined(AFX_TARG_ENU)
+#ifdef _WIN32
+LANGUAGE LANG_ENGLISH, SUBLANG_ENGLISH_US
+#pragma code_page(1252)
+#endif //_WIN32
+
+#ifdef APSTUDIO_INVOKED
+/////////////////////////////////////////////////////////////////////////////
+//
+// TEXTINCLUDE
+//
+
+1 TEXTINCLUDE DISCARDABLE 
+BEGIN
+    "resource.h\0"
+END
+
+2 TEXTINCLUDE DISCARDABLE 
+BEGIN
+    "#include ""afxres.h""\r\n"
+    "\0"
+END
+
+3 TEXTINCLUDE DISCARDABLE 
+BEGIN
+    "#define _AFX_NO_SPLITTER_RESOURCES\r\n"
+    "#define _AFX_NO_OLE_RESOURCES\r\n"
+    "#define _AFX_NO_TRACKER_RESOURCES\r\n"
+    "#define _AFX_NO_PROPERTY_RESOURCES\r\n"
+    "\r\n"
+    "#if !defined(AFX_RESOURCE_DLL) || defined(AFX_TARG_ENU)\r\n"
+    "#ifdef _WIN32\r\n"
+    "LANGUAGE 9, 1\r\n"
+    "#pragma code_page(1252)\r\n"
+    "#endif //_WIN32\r\n"
+    "#include ""res\\SkelGen.rc2""  // non-Microsoft Visual C++ edited resources\r\n"
+    "#include ""afxres.rc""         // Standard components\r\n"
+    "#endif\r\n"
+    "\0"
+END
+
+#endif    // APSTUDIO_INVOKED
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Icon
+//
+
+// Icon with lowest ID value placed first to ensure application icon
+// remains consistent on all systems.
+IDR_MAINFRAME           ICON    DISCARDABLE     "res\\SkelGen.ico"
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Dialog
+//
+
+IDD_SKELGEN_DIALOG DIALOGEX 0, 0, 269, 318
+STYLE DS_MODALFRAME | WS_POPUP | WS_VISIBLE | WS_CAPTION | WS_SYSMENU
+EXSTYLE WS_EX_CLIENTEDGE | WS_EX_APPWINDOW
+CAPTION "Fluid Studios' Skeleton Source File Generator v1.2"
+FONT 8, "MS Sans Serif"
+BEGIN
+    EDITTEXT        IDC_DEST,13,19,196,12,ES_AUTOHSCROLL
+    PUSHBUTTON      "Browse",IDC_BROWSE_DEST,217,19,38,12
+    CONTROL         "C",IDC_GEN_C,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,44,
+                    34,24,12
+    CONTROL         "H",IDC_GEN_H,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,76,
+                    34,24,12
+    CONTROL         "CPP",IDC_GEN_CPP,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,
+                    106,34,30,12
+    CONTROL         "HPP",IDC_GEN_HPP,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,
+                    144,34,30,12
+    CONTROL         "Overwrite",IDC_OVERWRITE,"Button",BS_AUTOCHECKBOX | 
+                    BS_LEFTTEXT | WS_TABSTOP,209,34,46,10
+    COMBOBOX        IDC_TEMPLATES,13,67,196,64,CBS_DROPDOWNLIST | CBS_SORT | 
+                    WS_VSCROLL | WS_TABSTOP
+    PUSHBUTTON      "Refresh",IDC_REFRESH,217,67,38,12
+    PUSHBUTTON      "View template files",IDC_VIEW_TEMPLATES,180,83,75,12
+    EDITTEXT        IDC_DESCRIPTION,66,118,189,14,ES_AUTOHSCROLL
+    EDITTEXT        IDC_CLASS,66,134,189,14,ES_AUTOHSCROLL
+    EDITTEXT        IDC_USER1,66,150,189,14,ES_AUTOHSCROLL
+    EDITTEXT        IDC_USER2,66,166,189,14,ES_AUTOHSCROLL
+    EDITTEXT        IDC_USER3,66,182,189,14,ES_AUTOHSCROLL
+    EDITTEXT        IDC_USER4,66,198,189,14,ES_AUTOHSCROLL
+    EDITTEXT        IDC_USER5,66,214,189,14,ES_AUTOHSCROLL
+    PUSHBUTTON      "View macro files",IDC_VIEW_MACROS,180,232,75,12
+    EDITTEXT        IDC_KERNING,83,266,172,14,ES_AUTOHSCROLL
+    DEFPUSHBUTTON   "Generate",IDOK,7,290,50,21,0,WS_EX_DLGMODALFRAME | 
+                    WS_EX_CLIENTEDGE
+    PUSHBUTTON      "Help",IDC_HLP,138,293,38,15
+    PUSHBUTTON      "About",IDC_ABOUT,181,293,38,15
+    PUSHBUTTON      "Exit",IDCANCEL,224,293,38,15
+    RTEXT           "Bubble font kerning:",IDC_STATIC,13,266,66,14,
+                    SS_CENTERIMAGE
+    GROUPBOX        "Source file (may include path, extensions will be ignored)",
+                    IDC_STATIC,7,7,255,45,0,WS_EX_DLGMODALFRAME
+    GROUPBOX        "Macros",IDC_STATIC,7,105,255,146,0,WS_EX_DLGMODALFRAME
+    RTEXT           "[class]:",IDC_STATIC,13,134,50,14,SS_CENTERIMAGE
+    RTEXT           "[description]:",IDC_STATIC,13,118,50,14,SS_CENTERIMAGE
+    RTEXT           "[user1]:",IDC_STATIC,13,150,50,14,SS_CENTERIMAGE
+    RTEXT           "[user2]:",IDC_STATIC,13,166,50,14,SS_CENTERIMAGE
+    RTEXT           "[user3]:",IDC_STATIC,13,182,50,14,SS_CENTERIMAGE
+    GROUPBOX        "Templates",IDC_STATIC,7,54,255,49,0,WS_EX_DLGMODALFRAME
+    RTEXT           "[user4]:",IDC_STATIC,13,198,50,14,SS_CENTERIMAGE
+    RTEXT           "[user5]:",IDC_STATIC,13,214,50,14,SS_CENTERIMAGE
+    GROUPBOX        "Other options",IDC_STATIC,7,253,255,35,0,
+                    WS_EX_DLGMODALFRAME
+END
+
+IDD_ABOUT_DIALOG DIALOG DISCARDABLE  0, 0, 191, 73
+STYLE DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "About SkelGen"
+FONT 8, "MS Sans Serif"
+BEGIN
+    PUSHBUTTON      "OK",IDOK,166,52,18,14
+    PUSHBUTTON      "Email the author",IDC_EMAIL,43,38,105,11
+    PUSHBUTTON      "Visit the download website",IDC_DOWNLOAD,43,54,105,11
+    CTEXT           "Fluid Studios' SkelGen - Source file skeleton generator\n\nCopyright 2000, Fluid Studios, Inc., all rights reserved.",
+                    IDC_STATIC,7,7,177,28
+END
+
+IDD_HELP DIALOG DISCARDABLE  0, 0, 370, 178
+STYLE DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "Help"
+FONT 8, "Courier New"
+BEGIN
+    DEFPUSHBUTTON   "OK",IDOK,160,157,50,14
+    EDITTEXT        IDC_EDIT,7,7,356,148,ES_MULTILINE | ES_AUTOVSCROLL | 
+                    ES_READONLY | WS_VSCROLL
+END
+
+
+#ifndef _MAC
+/////////////////////////////////////////////////////////////////////////////
+//
+// Version
+//
+
+VS_VERSION_INFO VERSIONINFO
+ FILEVERSION 1,0,0,1
+ PRODUCTVERSION 1,0,0,1
+ FILEFLAGSMASK 0x3fL
+#ifdef _DEBUG
+ FILEFLAGS 0x1L
+#else
+ FILEFLAGS 0x0L
+#endif
+ FILEOS 0x4L
+ FILETYPE 0x1L
+ FILESUBTYPE 0x0L
+BEGIN
+    BLOCK "StringFileInfo"
+    BEGIN
+        BLOCK "040904b0"
+        BEGIN
+            VALUE "Comments", "Contact author at: midnight@graphicspapers.com\0"
+            VALUE "CompanyName", "Fluid Studios, Inc.\0"
+            VALUE "FileDescription", "Source code skeleton file generator\0"
+            VALUE "FileVersion", "1, 0, 0, 1\0"
+            VALUE "InternalName", "SkelGen\0"
+            VALUE "LegalCopyright", "Copyright (C) 2000 Paul Nettle\0"
+            VALUE "LegalTrademarks", "\0"
+            VALUE "OriginalFilename", "SkelGen.exe\0"
+            VALUE "PrivateBuild", "\0"
+            VALUE "ProductName", "SkelGen\0"
+            VALUE "ProductVersion", "1, 0, 0, 1\0"
+            VALUE "SpecialBuild", "\0"
+        END
+    END
+    BLOCK "VarFileInfo"
+    BEGIN
+        VALUE "Translation", 0x409, 1200
+    END
+END
+
+#endif    // !_MAC
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// DESIGNINFO
+//
+
+#ifdef APSTUDIO_INVOKED
+GUIDELINES DESIGNINFO DISCARDABLE 
+BEGIN
+    IDD_SKELGEN_DIALOG, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 262
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 311
+    END
+
+    IDD_ABOUT_DIALOG, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 184
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 66
+    END
+
+    IDD_HELP, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 363
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 171
+    END
+END
+#endif    // APSTUDIO_INVOKED
+
+#endif    // English (U.S.) resources
+/////////////////////////////////////////////////////////////////////////////
+
+
+
+#ifndef APSTUDIO_INVOKED
+/////////////////////////////////////////////////////////////////////////////
+//
+// Generated from the TEXTINCLUDE 3 resource.
+//
+#define _AFX_NO_SPLITTER_RESOURCES
+#define _AFX_NO_OLE_RESOURCES
+#define _AFX_NO_TRACKER_RESOURCES
+#define _AFX_NO_PROPERTY_RESOURCES
+
+#if !defined(AFX_RESOURCE_DLL) || defined(AFX_TARG_ENU)
+#ifdef _WIN32
+LANGUAGE 9, 1
+#pragma code_page(1252)
+#endif //_WIN32
+#include "res\SkelGen.rc2"  // non-Microsoft Visual C++ edited resources
+#include "afxres.rc"         // Standard components
+#endif
+
+/////////////////////////////////////////////////////////////////////////////
+#endif    // not APSTUDIO_INVOKED
+

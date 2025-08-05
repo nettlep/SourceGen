@@ -1,0 +1,17 @@
+// Originally released under a custom license.
+// This historical re-release is provided under the MIT License.
+// See the LICENSE file in the repo root for details.
+//
+// https://github.com/nettlep
+//
+// ----------------------------------------------------------------------------
+// Macro file that contains common macros for all files/projects
+//
+// Feel free to add/remove/edit the macros in this file as you see fit
+// ----------------------------------------------------------------------------
+
+author          = Paul Nettle
+author_name     = Paul Nettle
+author_initials = PDN
+author_email    = midnight@FluidStudios.com
+author_url      = www.FluidStudios.com
